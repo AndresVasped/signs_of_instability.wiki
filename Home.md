@@ -24,11 +24,9 @@ Un **talud** es una superficie inclinada respecto a la horizontal, y puede prese
 
 El proceso de monitoreo involucra la medición continua de variables como:
 
-- 📏 Desplazamiento horizontal  
-- 💧 Presión del agua  
-- 🌡️ Temperatura ambiente  
-- 📐 Deformación  
-- 🌧️ Precipitaciones  
+- 📏 Inclinacio de la tierra
+- 💧 Humedad del suelo
+- 🌧️ Medicion de lluvia  
 - 🌋 Actividad sísmica (vibraciones o choques)
 
 Estas mediciones permiten **observar el comportamiento de las pendientes** y detectar señales tempranas de **inestabilidad en taludes**, facilitando la implementación de **sistemas de alerta temprana**.
@@ -49,5 +47,7 @@ Estas mediciones permiten **observar el comportamiento de las pendientes** y det
 
 - [Vestalia Blog – Qué es un talud y para qué sirve](https://vestalia.es/actualidad/que-es-un-talud-y-para-que-sirve/)  
   *Accedido: 4 agosto 2025*
+- [Humedad Del Suelo: Cómo Medir Y Controlar Su Nivel](https://eos.com/es/blog/humedad-del-suelo/)
+- [Condiciones de intensidad y duración de las precipitaciones para movimientos](https://progearthplanetsci.springeropen.com/articles/10.1186/s40645-015-0049-2)
 
 
